@@ -1,0 +1,3 @@
+/home/batasya/llama.cpp/build/bin/llama-server -m /home/batasya/models/qwen2.5-3b-instruct-q4_k_m.gguf -ngl 99 -c 18432 -np 3 -kvu -t 8 -cram 0 --port 8080
+/home/batasya/llama.cpp/build/bin/llama-server -m /home/batasya/models/qwen2.5-3b-instruct-q4_k_m.gguf -ngl 0 -c 18432 -np 3 -kvu -t 8 -cram 0 --port 8080
+/home/batasya/llama.cpp/build/bin/llama-server -m /home/batasya/models/qwen2.5-3b-instruct-q8_0.gguf -ngl 99 -c 18432 -np 3 -kvu -t 8 -cram 0 --port 8080
